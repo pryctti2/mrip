@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Monitoreo y Riego Automatizado de Plantas</title>
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    </head>
+    <body>
+
+        <nav class="navbar" id="navbar">
+            <div class="nav-inner">
+                <span class="nav-logo">🌱 PlantaIoT</span>
+                <div class="nav-links">
+                    <a href="#problema">Problema</a>
+                    <a href="#solucion">Solución</a>
+                    <a href="#modos">Modos</a>
+                    <a href="#ciclo">Ciclo</a>
+                    <a href="#impacto">Impacto</a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="hero">
+            <div class="hero-bg-pattern"></div>
+            <div class="particles">
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="hero-content reveal-hero">
+                <span class="hero-tag">Proyecto IoT · Arduino · Android</span>
+                <h1 class="hero-tittle">
+                    Monitoreo y Riego
+                    <br>
+                    <em>Inteligente</em> de Plantas
+                </h1>
+                <p class="hero-sub">
+                    Integrando Internet de las Cosas (IoT) para el cuidado sostenible de ecosistemas domésticos y agrícolas.
+                </p>
+                <div class="hero-team">
+                    <span class="team-label">Integrantes</span>
+                    <div class="team-names">
+                        <span>Chavez Garcia Carlos</span>
+                        <span>Bonifacio Alvarado Stephanie</span>
+                        <span>Verastegui Herrera Henry</span>
+                    </div>
+                </div>
+                <a href="#problema" class="scroll-cta">
+                    <span>Explorar</span>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+            <div class="hero-visual reveal-hero delay-2">
+                <div class="plant-circle">
+                    <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="plant-svg">
+                        <ellipse cx="100" cy="165" rx="40" ry="10" fill="#8B5E3C" opacity="0.4"></ellipse>
+                        <path d="M68 130 Q65 165 100 168 Q135 165 132 130 Z" fill="#A0522D"></path>
+                        <path d="M64 128 Q64 134 100 136 Q136 134 136 128 Q136 122 100 120 Q64 122 64 128Z" fill="#C4742E"></path>
+                        <ellipse cx="100" cy="122" rx="36" ry="8" fill="#5C3317"></ellipse>
+                        <line x1="100" y1="120" x2="100" y2="60" stroke="#2D6A4F" stroke-width="4" stroke-linecap="round"></line>
+                        <path d="M100 90 Q120 70 130 80 Q120 100 100 95Z" fill="#52B788"></path>
+                        <path d="M100 80 Q80 60 70 70 Q80 90 100 85Z" fill="#40916C"></path>
+                        <path d="M100 70 Q118 52 126 62 Q116 80 100 75Z" fill="#74C69D"></path>
+                        <path d="M100 62 Q84 44 76 54 Q86 72 100 67Z" fill="#52B788"></path>
+                        <circle cx="60" cy="100" r="4" fill="#48CAE4" opacity="0.7"></circle>
+                        <circle cx="55" cy="110" r="2.5" fill="#48CAE4" opacity="0.5"></circle>
+                        <circle cx="65" cy="115" r="3" fill="#48CAE4" opacity="0.6"></circle>
+                        <path d="M140 60 Q148 55 148 65" stroke="#95D5B2" stroke-width="2" fill="none" stroke-linecap="round"></path>
+                        <path d="M143 55 Q155 48 155 65" stroke="#95D5B2" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"></path>
+                        <path d="M146 50 Q162 41 162 65" stroke="#95D5B2" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.4"></path>
+                    </svg>
+                    <div class="sensor-badge sensor-humidity">💧 53%<br><small>Humedad</small></div>
+                    <div class="sensor-badge sensor-temp">🌡 24°C<br><small>Temp.</small></div>
+                    <div class="ring ring-1"></div>
+                    <div class="ring ring-2"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-light" id="problema">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow">El Problema</span>
+                    <h2>El Reto del Cuidado Tradicional<br>en Adultos Mayores</h2>
+                </div>
+                <div class="cards-grid three-col">
+                    <div class="card card-problem reveal delay-1">
+                        <div class="card-icon">👁️‍🗨️</div>
+                        <h3>Falta de Visibilidad</h3>
+                        <p>Les resulta muy difícil monitorear variables críticas como la humedad del suelo y la temperatura ambiental.</p>
+                    </div>
+                    <div class="card card-problem reveal delay-2">
+                        <div class="card-icon">🧠</div>
+                        <h3>Sobrecarga de Memoria</h3>
+                        <p>El olvido involuntario de las rutinas de riego es común, poniendo en riesgo la salud del cultivo.</p>
+                    </div>
+                    <div class="card card-problem reveal delay-3">
+                        <div class="card-icon">💪</div>
+                        <h3>Impacto Físico</h3>
+                        <p>La falta de precisión genera pérdida de plantas en el hogar y estrés hídrico en las chacras.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-dark" id="solucion">
+            <div class="container">
+                <div class="section-header light reveal">
+                    <span class="eyebrow">La Solución</span>
+                    <h2>Un Ecosistema Automatizado y Accesible</h2>
+                </div>
+                <div class="flow-diagram">
+                    <div class="flow-step reveal delay-1">
+                        <div class="flow-icon">📱</div>
+                        <h3>Control Remoto</h3>
+                        <p>Aplicación móvil para Android que permite monitorear el estado de la planta desde cualquier lugar.</p>
+                    </div>
+                    <div class="flow-arrow reveal delay-2">→</div>
+                    <div class="flow-step flow-step-center reveal delay-2">
+                        <div class="flow-icon">⚙️</div>
+                        <h3>Hardware IoT</h3>
+                        <p>Sistema basado en Arduino que procesa los datos de los sensores en tiempo real.</p>
+                    </div>
+                    <div class="flow-arrow reveal delay-3">→</div>
+                    <div class="flow-step reveal delay-3">
+                        <div class="flow-icon">🌿</div>
+                        <h3>Acción Física</h3>
+                        <p>Bomba de agua integrada que ejecuta el riego: Automático (según sensores) o Manual (por el usuario).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-cream" id="modos">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow">Flexibilidad</span>
+                    <h2>Adaptado a las Necesidades del Usuario</h2>
+                </div>
+                <div class="cards-grid two-col">
+                    <div class="card card-mode card-auto reveal delay-1">
+                        <div class="mode-badge">AUTO</div>
+                        <div class="mode-icon">🔄</div>
+                        <h3>Modo Automático</h3>
+                        <div class="mode-detail">
+                            <strong>Función:</strong>
+                            <p>El sistema Arduino toma control total basado en los umbrales de los sensores, actuando sin intervención humana.</p>
+                        </div>
+                        <div class="mode-detail">
+                            <strong>Valor:</strong>
+                            <p>Otorga tranquilidad absoluta al usuario, ideal para prevenir el olvido y optimizar cada gota de agua.</p>
+                        </div>
+                    </div>
+                    <div class="card card-mode card-manual reveal delay-2">
+                        <div class="mode-badge mode-badge-manual">MANUAL</div>
+                        <div class="mode-icon">💧</div>
+                        <h3>Modo Manual</h3>
+                        <div class="mode-detail">
+                            <strong>Función:</strong>
+                            <p>El usuario activa la bomba de agua remotamente desde cualquier lugar presionando el comando en la aplicación.</p>
+                        </div>
+                        <div class="mode-detail">
+                            <strong>Valor:</strong>
+                            <p>Mantiene el vínculo emocional del cuidado y la interacción directa con la planta, eliminando la exigencia física.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-light" id="ciclo">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow">Funcionamiento</span>
+                    <h2>El Ciclo de Automatización Inteligente</h2>
+                </div>
+                <div class="cycle-container">
+                    <div class="cycle-center reveal">
+                        <div class="cycle-ring"></div>
+                        <span>Equilibrio<br>Restaurado</span>
+                    </div>
+                    <div class="cycle-steps">
+                        <div class="cycle-step step-1 reveal delay-1">
+                            <div class="step-num">1</div>
+                            <p>Sensor detecta niveles críticos de baja humedad en el suelo.</p>
+                        </div>
+                        <div class="cycle-step step-2 reveal delay-2">
+                            <div class="step-num">2</div>
+                            <p>Arduino procesa los datos y determina la necesidad hídrica.</p>
+                        </div>
+                        <div class="cycle-step step-3 reveal delay-3">
+                            <div class="step-num">3</div>
+                            <p>La bomba de agua se activa con precisión milimétrica.</p>
+                        </div>
+                        <div class="cycle-step step-4 reveal delay-4">
+                            <div class="step-num">4</div>
+                            <p>Se alcanza la humedad ideal y la bomba detiene su operación.</p>
+                        </div>
+                        <div class="cycle-step step-5 reveal delay-5">
+                            <div class="step-num">5</div>
+                            <p>La app Android notifica al usuario del estado óptimo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-dark" id="objetivos">
+            <div class="container">
+                <div class="section-header light reveal">
+                    <span class="eyebrow">Objetivos</span>
+                    <h2>Objetivos Centrales de Implementación</h2>
+                </div>
+                <div class="cards-grid three-col">
+                    <div class="card card-goal reveal delay-1">
+                        <div class="goal-icon">🌡️</div>
+                        <h3>Monitoreo Preciso</h3>
+                        <p>Medición constante de la humedad del suelo y la temperatura del entorno vegetal.</p>
+                    </div>
+                    <div class="card card-goal reveal delay-2">
+                        <div class="goal-icon">🛡️</div>
+                        <h3>Prolongación de Vida</h3>
+                        <p>Mayor y mejor cuidado para maximizar la longevidad y salud de la planta.</p>
+                    </div>
+                    <div class="card card-goal reveal delay-3">
+                        <div class="goal-icon">⚠️</div>
+                        <h3>Prevención de Pérdidas</h3>
+                        <p>Evitar la muerte de las plantas por deshidratación severa o ahogamiento por exceso de riego.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-ods" id="impacto">
+            <div class="container">
+                <div class="ods-quote reveal">
+                    <blockquote>"De la maceta al planeta."</blockquote>
+                    <p>Cómo una solución de hardware de bajo consumo para el hogar se alinea directamente con la Agenda 2030 de las Naciones Unidas.</p>
+                </div>
+
+                <div class="ods-grid">
+                    <div class="ods-card ods-12 reveal delay-1">
+                        <div class="ods-badge ods-badge-12">ODS 12</div>
+                        <h3>Gestión Eficiente de Recursos Naturales</h3>
+                        <div class="ods-metas">
+                            <div class="meta-block">
+                                <span class="meta-num">Meta 12.2</span>
+                                <strong>Gestión Sostenible</strong>
+                                <p>Lograr la gestión y el uso eficiente y medible de los recursos naturales, enfocándose en la preservación del agua dulce.</p>
+                            </div>
+                            <div class="meta-block">
+                                <span class="meta-num">Meta 12.5</span>
+                                <strong>Reducción de Desechos</strong>
+                                <p>Disminuir considerablemente el desperdicio (de agua y plantas perdidas) mediante la prevención tecnológica y el riego de precisión.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ods-card ods-15 reveal delay-2">
+                        <div class="ods-badge">ODS 15</div>
+                        <h3>Preservación del Entorno Vegetal</h3>
+                        <div class="ods-items">
+                            <div class="meta-block">
+                                <span class="meta-num">Meta 15.1</span>
+                                <strong>Protección de Plantas</strong>
+                                <p>Contribuye a la conservación de la vida vegetal mediante el monitoreo constante de su salud.</p>
+                            </div>
+                            <div class="meta-block">
+                                <span class="meta-num">Meta 15.2</span>
+                                <strong>Cuidado Sostenible</strong>
+                                <p>Evita el daño de estrés hídrico o exceso de riego, manteniendo el equilibrio natural del sustrato.</p>
+                            </div>
+                            <div class="meta-block">
+                                <span class="meta-num">Meta 15.5</span>
+                                <strong>Optimización Hídrica</strong>
+                                <p>Asegura que el riego ocurra única y estrictamente cuando el suelo lo necesita.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ecosystem-box reveal">
+                    <h3>El Ecosistema de Valor Integral</h3>
+                    <div class="ecosystem-center">
+                        <div class="eco-core">
+                            <span>Hardware IoT</span>
+                            <span>+</span>
+                            <span>App Móvil</span>
+                        </div>
+                        <div class="eco-links">
+                            <div class="eco-link reveal delay-1">👴 Asistencia al Adulto Mayor y Prevención de Pérdidas</div>
+                            <div class="eco-link reveal delay-2">🌳 ODS 15 · Preservación Vegetal</div>
+                            <div class="eco-link reveal delay-3">♻️ ODS 12 · Consumo Responsable</div>
+                            <div class="eco-link reveal delay-4">🌍 Impacto Global · Agenda 2030</div>
+                        </div>
+                    </div>
+                    <p class="ecosystem-note">La tecnología de automatización trasciende la resolución de problemas cotidianos de accesibilidad; se convierte en el motor fundamental para cumplir las metas de sostenibilidad global desde nuestros propios hogares y chacras.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-plant">🌱</div>
+                <p class="footer-title">Monitoreo y Riego Inteligente de Plantas</p>
+                <p class="footer-names">Chavez Garcia Carlos · Bonifacio Alvarado Stephanie · Verastegui Herrera Henry</p>
+                <p class="footer-names">©2026 MRIP. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+
+        <script src="script.js" defer></script>
+    </body>
+</html>
